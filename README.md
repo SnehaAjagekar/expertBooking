@@ -106,18 +106,6 @@ The app will open at `http://localhost:3000`
 9. ⭐ Planetary Predictions
 10. 🧘 Chakra Alignment
 
-## 👥 Sample Experts
-
-- **Priya Sharma** - Birth Chart Reading (12 yrs, 4.9⭐)
-- **Rajesh Pandey** - Vedic Astrology (15 yrs, 4.8⭐)
-- **Ananya Gupta** - Tarot Reading (8 yrs, 4.7⭐)
-- **Vikram Singh** - Zodiac Guidance (10 yrs, 4.8⭐)
-- **Deepika Malhotra** - Numerology (11 yrs, 4.6⭐)
-- **Arjun Kapoor** - Horoscope Consulting (9 yrs, 4.7⭐)
-- **Neha Verma** - Western Astrology (13 yrs, 4.9⭐)
-- **Pooja Singh** - Chakra Alignment (7 yrs, 4.5⭐)
-- **Sanjay Tripathi** - Planetary Predictions (14 yrs, 4.8⭐)
-- **Meera Joshi** - Astrological Counseling (11 yrs, 4.7⭐)
 
 ## 🛡️ Double-Booking Prevention
 
@@ -221,15 +209,3 @@ expert-booking/
 
 MIT License - Feel free to use this project for personal or commercial purposes.
 
-## 👨‍💻 Author
-
-**Sneha Aj**
-- GitHub: [@SnehaAj](https://github.com/SnehaAj)
-
-## 📞 Support
-
-For issues, questions, or suggestions, please open an issue on GitHub.
-
----
-
-**Made with ✨ cosmic energy** | Deadline: February 22, 2026 | Status: ✅ Complete
