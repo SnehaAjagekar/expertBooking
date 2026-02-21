@@ -61,12 +61,7 @@ cd backend
 npm install
 ```
 
-Create `.env` file:
-```
-PORT=5000
-MONGODB_URI=mongodb+srv://user:password@cluster.mongodb.net/expert-booking
-NODE_ENV=development
-CORS_ORIGIN=http://localhost:3000
+
 ```
 
 Start backend:
