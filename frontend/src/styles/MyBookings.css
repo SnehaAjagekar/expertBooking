@@ -1,0 +1,141 @@
+.my-bookings {
+  background: rgba(30, 27, 75, 0.8);
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+}
+
+.my-bookings h1 {
+  color: #D4AF37;
+  margin-bottom: 40px;
+  font-size: 36px;
+  text-align: center;
+  text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.email-form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.email-input {
+  flex: 1;
+  min-width: 250px;
+  padding: 12px 14px;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  background: rgba(30, 27, 75, 0.6);
+  border-radius: 10px;
+  font-size: 14px;
+  color: #F8FAFC;
+}
+
+.email-input:focus {
+  outline: none;
+  border-color: #7C3AED;
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
+  background: rgba(30, 27, 75, 0.8);
+}
+
+.btn-search {
+  background: linear-gradient(135deg, #7C3AED 0%, #5B21B6 100%);
+  color: #F8FAFC;
+  padding: 12px 30px;
+  font-weight: 600;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.btn-search:hover:not(:disabled) {
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.5);
+  transform: translateY(-2px);
+}
+
+.bookings-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 25px;
+}
+
+.booking-card {
+  background: rgba(30, 27, 75, 0.6);
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  border-radius: 16px;
+  padding: 24px;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.booking-card:hover {
+  border-color: #7C3AED;
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.3);
+  transform: translateY(-8px);
+  background: rgba(30, 27, 75, 0.8);
+}
+
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 1px solid rgba(124, 58, 237, 0.2);
+  padding-bottom: 15px;
+}
+
+.booking-header h3 {
+  color: #D4AF37;
+  margin: 0;
+  font-size: 18px;
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+.status-badge {
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.pending {
+  background: linear-gradient(135deg, #EAB308 0%, #FACC15 100%);
+  color: #1a1a3e;
+}
+
+.status-badge.confirmed {
+  background: linear-gradient(135deg, #10B981 0%, #34D399 100%);
+  color: #F8FAFC;
+}
+
+.status-badge.completed {
+  background: linear-gradient(135deg, #06B6D4 0%, #22D3EE 100%);
+  color: #F8FAFC;
+}
+
+.status-badge.cancelled {
+  background: linear-gradient(135deg, #EF4444 0%, #F87171 100%);
+  color: #F8FAFC;
+}
+
+.booking-card p {
+  color: #E0E7FF;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.booking-card strong {
+  color: #D4AF37;
+}
+
+.booking-id {
+  color: #CBD5E1;
+  font-size: 12px;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(124, 58, 237, 0.2);
+}

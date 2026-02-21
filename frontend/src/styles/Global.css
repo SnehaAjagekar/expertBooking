@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Trebuchet MS', sans-serif;
+  background: linear-gradient(135deg, #0F172A 0%, #1E1B4B 50%, #312E81 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  padding: 20px;
+  position: relative;
+  overflow-x: hidden;
+  color: #F8FAFC;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    radial-gradient(1px 1px at 10% 20%, rgba(124, 58, 237, 0.3), rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 30% 70%, rgba(212, 175, 55, 0.2), rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 50% 50%, rgba(124, 58, 237, 0.25), rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 80% 10%, rgba(212, 175, 55, 0.15), rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 90% 60%, rgba(124, 58, 237, 0.2), rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 30% 80%, rgba(212, 175, 55, 0.2), rgba(0,0,0,0));
+  background-size: 200% 200%;
+  background-repeat: repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.cosmic-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(30, 27, 75, 0.95);
+  border-bottom: 2px solid #7C3AED;
+  backdrop-filter: blur(10px);
+  padding: 20px 0;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.2);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #D4AF37;
+  font-size: 28px;
+  font-weight: 700;
+  text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-btn {
+  padding: 10px 25px;
+  border: 2px solid rgba(124, 58, 237, 0.3);
+  background: rgba(124, 58, 237, 0.1);
+  color: #E0E7FF;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.nav-btn:hover {
+  border-color: #7C3AED;
+  background: rgba(124, 58, 237, 0.2);
+  box-shadow: 0 0 15px rgba(124, 58, 237, 0.3);
+}
+
+.nav-btn.active {
+  background: linear-gradient(135deg, #7C3AED 0%, #5B21B6 100%);
+  color: #F8FAFC;
+  border-color: #D4AF37;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.4);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  background: rgba(30, 27, 75, 0.6);
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #F8FAFC;
+  transition: all 0.3s ease;
+}
+
+input::placeholder, textarea::placeholder, select::placeholder {
+  color: #CBD5E1;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #7C3AED;
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
+  background: rgba(30, 27, 75, 0.8);
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #D4AF37;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.error {
+  background: rgba(239, 68, 68, 0.15);
+  color: #FECACA;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.no-results,
+.no-bookings,
+.no-slots {
+  text-align: center;
+  padding: 40px;
+  color: #CBD5E1;
+  font-size: 16px;
+}
